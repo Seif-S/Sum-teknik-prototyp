@@ -1,4 +1,4 @@
-::: mermaid
+``` mermaid
 ---
 title: exemple automation sensor machine
 ---
@@ -22,4 +22,4 @@ onoffstate -- no --> stop
 condition -- no --> alert
 condition -- yes --> check
 alert --> check
-:::
+```
